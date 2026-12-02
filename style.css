@@ -1,0 +1,291 @@
+
+/* =====================================
+   ONDULATÓRIA - CSS ACESSÍVEL
+   ===================================== */
+
+/* Configurações gerais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --cor-fundo: #07152e;
+    --cor-cartao: #102b50;
+    --cor-destaque: #38bdf8;
+    --cor-secundaria: #a78bfa;
+    --cor-texto: #ffffff;
+    --cor-texto-secundario: #e0e7ff;
+    --cor-foco: #facc15;
+}
+
+/* Corpo da página */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg, #07152e, #123b65, #312e81);
+    color: var(--cor-texto);
+    line-height: 1.8;
+    font-size: 18px;
+    min-height: 100vh;
+}
+
+/* Cabeçalho */
+header {
+    text-align: center;
+    padding: 45px 20px;
+    background: #061225;
+    border-bottom: 3px solid var(--cor-destaque);
+}
+
+header h1 {
+    font-size: 2.5rem;
+    color: var(--cor-destaque);
+    margin-bottom: 15px;
+}
+
+header p {
+    color: var(--cor-texto-secundario);
+    font-size: 1.1rem;
+}
+
+/* Menu de navegação */
+nav {
+    background: #102b50;
+    padding: 18px;
+    text-align: center;
+}
+
+nav a {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 12px 16px;
+    border-radius: 8px;
+    margin: 5px;
+}
+
+nav a:hover {
+    background: var(--cor-destaque);
+    color: #07152e;
+}
+
+/* Conteúdo principal */
+main {
+    max-width: 1100px;
+    margin: auto;
+    padding: 30px 20px;
+}
+
+/* Seções */
+section {
+    background: var(--cor-cartao);
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 15px;
+    border-left: 5px solid var(--cor-destaque);
+}
+
+section h2 {
+    color: var(--cor-destaque);
+    margin-bottom: 15px;
+    font-size: 1.7rem;
+}
+
+section h3 {
+    color: var(--cor-secundaria);
+    margin: 15px 0;
+}
+
+/* Textos */
+p {
+    margin-bottom: 15px;
+    color: var(--cor-texto-secundario);
+}
+
+strong {
+    color: #ffffff;
+}
+
+/* Fórmulas */
+.formula {
+    background: #061225;
+    color: #67e8f9;
+    padding: 20px;
+    text-align: center;
+    font-size: 1.4rem;
+    font-weight: bold;
+    border-radius: 10px;
+    margin: 20px 0;
+    overflow-wrap: anywhere;
+}
+
+/* Cartões de conteúdo */
+.container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #173b65;
+    padding: 22px;
+    border-radius: 12px;
+    border: 2px solid #38bdf8;
+    transition: transform 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card h3 {
+    color: #67e8f9;
+}
+
+/* Botões */
+button {
+    background: var(--cor-destaque);
+    color: #07152e;
+    border: none;
+    padding: 14px 22px;
+    border-radius: 8px;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #a78bfa;
+    color: #07152e;
+}
+
+/* Links */
+a {
+    color: #7dd3fc;
+}
+
+a:hover {
+    color: #c4b5fd;
+}
+
+/* Acessibilidade: foco pelo teclado */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+    outline: 4px solid var(--cor-foco);
+    outline-offset: 4px;
+}
+
+/* Acessibilidade: seleção de texto */
+::selection {
+    background: #facc15;
+    color: #07152e;
+}
+
+/* Imagens */
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+/* Tabelas */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+}
+
+th, td {
+    padding: 14px;
+    border: 1px solid #7dd3fc;
+    text-align: left;
+}
+
+th {
+    background: #061225;
+    color: #67e8f9;
+}
+
+td {
+    background: #173b65;
+}
+
+/* Rodapé */
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #061225;
+    color: white;
+    border-top: 3px solid var(--cor-destaque);
+}
+
+/* Link para pular ao conteúdo */
+.pular-conteudo {
+    position: absolute;
+    left: -9999px;
+    top: 10px;
+    background: #facc15;
+    color: #07152e;
+    padding: 12px;
+    z-index: 1000;
+}
+
+.pular-conteudo:focus {
+    left: 10px;
+}
+
+/* Respeitar preferência por menos animações */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+
+/* Responsividade para celulares */
+@media (max-width: 600px) {
+    body {
+        font-size: 16px;
+    }
+
+    header h1 {
+        font-size: 1.8rem;
+    }
+
+    nav a {
+        display: block;
+    }
+
+    section {
+        padding: 18px;
+    }
+
+    .formula {
+        font-size: 1.1rem;
+    }
+}
+
+/* Opção de alto contraste */
+@media (prefers-contrast: more) {
+    body {
+        background: #000000;
+        color: #ffffff;
+    }
+
+    section, .card {
+        border: 2px solid #ffffff;
+    }
+
+    a, button {
+        text-decoration: underline;
+    }
+}
