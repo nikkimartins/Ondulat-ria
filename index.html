@@ -5,306 +5,414 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <meta name="description" content="Aprenda sobre Ondulatória, ondas, frequência, período, comprimento de onda e velocidade.">
+    <meta name="description"
+    content="Site acessível sobre Ondulatória para todos os estudantes.">
 
-    <title>Ondulatória - Física Acessível</title>
+    <title>Ondulatória - Física para Todos</title>
 
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <a href="#conteudo" class="pular">
-        Pular para o conteúdo principal
-    </a>
+<a href="#conteudo" class="pular">
+    Pular para o conteúdo principal
+</a>
 
-    <header>
-        <h1>Ondulatória</h1>
-        <p>Descubra o mundo das ondas e seus fenômenos físicos!</p>
+<header>
+    <h1>Ondulatória</h1>
+    <p>Aprendendo Física de maneira acessível para todos!</p>
+</header>
 
-        <nav aria-label="Menu principal">
-            <ul>
-                <li><a href="#introducao">Introdução</a></li>
-                <li><a href="#tipos">Tipos de ondas</a></li>
-                <li><a href="#caracteristicas">Características</a></li>
-                <li><a href="#formulas">Fórmulas</a></li>
-                <li><a href="#exercicios">Exercícios</a></li>
-            </ul>
-        </nav>
-    </header>
+<!-- FERRAMENTAS DE ACESSIBILIDADE -->
 
-    <main id="conteudo">
+<section class="acessibilidade" aria-label="Ferramentas de acessibilidade">
 
-        <section id="introducao" aria-labelledby="titulo-introducao">
-            <h2 id="titulo-introducao">O que é Ondulatória?</h2>
+    <h2>Recursos de acessibilidade</h2>
+
+    <button onclick="aumentarFonte()">
+        Aumentar letras
+    </button>
+
+    <button onclick="diminuirFonte()">
+        Diminuir letras
+    </button>
+
+    <button onclick="alternarContraste()" 
+    aria-pressed="false" id="contraste">
+        Ativar alto contraste
+    </button>
+
+    <button onclick="lerPagina()">
+        Ler conteúdo em voz alta
+    </button>
+
+    <button onclick="pararLeitura()">
+        Parar leitura
+    </button>
+
+</section>
+
+<nav aria-label="Navegação principal">
+    <a href="#introducao">Introdução</a>
+    <a href="#tipos">Tipos de ondas</a>
+    <a href="#caracteristicas">Características</a>
+    <a href="#formulas">Fórmulas</a>
+    <a href="#fenomenos">Fenômenos</a>
+    <a href="#exercicios">Exercícios</a>
+</nav>
+
+<main id="conteudo">
+
+    <section id="introducao">
+
+        <h2>O que é Ondulatória?</h2>
+
+        <p>
+            Ondulatória é a área da Física que estuda as ondas
+            e como elas transportam energia.
+        </p>
+
+        <p>
+            Podemos encontrar ondas no som, na luz,
+            no mar e nas transmissões de rádio.
+        </p>
+
+        <div class="informacao">
+            <strong>Exemplo do cotidiano:</strong>
+            Quando jogamos uma pedra na água, aparecem
+            ondas que se espalham pela superfície.
+        </div>
+
+        <img
+            src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21"
+            alt="Ondas do mar se espalhando pela superfície da água."
+        >
+
+    </section>
+
+    <section id="tipos">
+
+        <h2>Tipos de ondas</h2>
+
+        <article>
+            <h3>Ondas mecânicas</h3>
 
             <p>
-                Ondulatória é a parte da Física que estuda as ondas,
-                suas características, seus movimentos e os fenômenos
-                relacionados à propagação de energia.
+                Precisam de um material para se propagar,
+                como água, ar ou uma corda.
             </p>
+
+            <p><strong>Exemplo:</strong> som e ondas do mar.</p>
+        </article>
+
+        <article>
+            <h3>Ondas eletromagnéticas</h3>
 
             <p>
-                As ondas estão presentes em nosso cotidiano, como
-                no som, na luz, nas ondas do mar e nas transmissões
-                de rádio.
+                Não precisam de um meio material.
+                Podem se propagar no vácuo.
             </p>
 
-            <img
-                src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21"
-                alt="Ondas do mar se propagando na superfície da água"
-                class="imagem"
-            >
-        </section>
+            <p><strong>Exemplo:</strong> luz e ondas de rádio.</p>
+        </article>
 
-        <section id="tipos" aria-labelledby="titulo-tipos">
-            <h2 id="titulo-tipos">Tipos de ondas</h2>
+        <article>
+            <h3>Ondas transversais</h3>
 
-            <article>
-                <h3>Ondas mecânicas</h3>
-                <p>
-                    Precisam de um meio material para se propagar,
-                    como o ar, a água ou uma corda.
-                </p>
-                <p><strong>Exemplo:</strong> ondas sonoras e ondas do mar.</p>
-            </article>
+            <p>
+                A vibração acontece em uma direção
+                perpendicular à propagação.
+            </p>
+        </article>
 
-            <article>
-                <h3>Ondas eletromagnéticas</h3>
-                <p>
-                    Não precisam de um meio material para se propagar.
-                    Conseguem viajar até mesmo no vácuo.
-                </p>
-                <p><strong>Exemplo:</strong> luz, ondas de rádio e micro-ondas.</p>
-            </article>
+        <article>
+            <h3>Ondas longitudinais</h3>
 
-            <article>
-                <h3>Ondas transversais</h3>
-                <p>
-                    A vibração acontece perpendicularmente à direção
-                    de propagação da onda.
-                </p>
-            </article>
+            <p>
+                A vibração acontece na mesma direção
+                da propagação.
+            </p>
+        </article>
 
-            <article>
-                <h3>Ondas longitudinais</h3>
-                <p>
-                    A vibração acontece na mesma direção da
-                    propagação da onda.
-                </p>
-            </article>
-        </section>
+    </section>
 
-        <section id="caracteristicas" aria-labelledby="titulo-caracteristicas">
-            <h2 id="titulo-caracteristicas">Características das ondas</h2>
+    <section id="caracteristicas">
 
-            <ul>
-                <li>
-                    <strong>Amplitude:</strong>
-                    distância máxima entre a posição de equilíbrio
-                    e a crista ou o vale.
-                </li>
+        <h2>Características das ondas</h2>
 
-                <li>
-                    <strong>Comprimento de onda (λ):</strong>
-                    distância entre duas cristas consecutivas
-                    ou dois vales consecutivos.
-                </li>
+        <ul>
+            <li>
+                <strong>Amplitude:</strong>
+                altura máxima da onda em relação ao equilíbrio.
+            </li>
 
-                <li>
-                    <strong>Frequência (f):</strong>
-                    quantidade de oscilações realizadas por segundo.
-                </li>
+            <li>
+                <strong>Frequência:</strong>
+                quantidade de oscilações por segundo.
+            </li>
 
-                <li>
-                    <strong>Período (T):</strong>
-                    tempo necessário para completar uma oscilação.
-                </li>
+            <li>
+                <strong>Período:</strong>
+                tempo necessário para uma oscilação completa.
+            </li>
 
-                <li>
-                    <strong>Velocidade (v):</strong>
-                    rapidez com que a onda se propaga.
-                </li>
-            </ul>
-        </section>
+            <li>
+                <strong>Comprimento de onda:</strong>
+                distância entre duas cristas consecutivas.
+            </li>
 
-        <section id="formulas" aria-labelledby="titulo-formulas">
-            <h2 id="titulo-formulas">Fórmulas importantes</h2>
+            <li>
+                <strong>Velocidade:</strong>
+                rapidez com que a onda se propaga.
+            </li>
+        </ul>
 
-            <article>
-                <h3>Velocidade da onda</h3>
-                <p class="formula">v = λ × f</p>
-                <p>Velocidade = comprimento de onda × frequência.</p>
-            </article>
+    </section>
 
-            <article>
-                <h3>Frequência e período</h3>
-                <p class="formula">f = 1 / T</p>
-                <p>A frequência é o inverso do período.</p>
-            </article>
+    <section id="formulas">
 
-            <article>
-                <h3>Período</h3>
-                <p class="formula">T = 1 / f</p>
-                <p>O período é o inverso da frequência.</p>
-            </article>
-        </section>
+        <h2>Fórmulas da Ondulatória</h2>
 
-        <section id="fenomenos" aria-labelledby="titulo-fenomenos">
-            <h2 id="titulo-fenomenos">Fenômenos ondulatórios</h2>
+        <article>
+            <h3>Velocidade da onda</h3>
+            <p class="formula">v = λ × f</p>
+            <p>Velocidade é igual ao comprimento de onda multiplicado pela frequência.</p>
+        </article>
 
-            <article>
-                <h3>Reflexão</h3>
-                <p>Ocorre quando a onda retorna após encontrar um obstáculo.</p>
-            </article>
+        <article>
+            <h3>Frequência</h3>
+            <p class="formula">f = 1 / T</p>
+            <p>Frequência é o inverso do período.</p>
+        </article>
 
-            <article>
-                <h3>Refração</h3>
-                <p>Ocorre quando a onda passa de um meio para outro,
-                podendo mudar sua velocidade.</p>
-            </article>
+        <article>
+            <h3>Período</h3>
+            <p class="formula">T = 1 / f</p>
+            <p>Período é o inverso da frequência.</p>
+        </article>
 
-            <article>
-                <h3>Difração</h3>
-                <p>É a capacidade de uma onda contornar obstáculos
-                ou atravessar aberturas.</p>
-            </article>
+    </section>
 
-            <article>
-                <h3>Interferência</h3>
-                <p>Ocorre quando duas ou mais ondas se encontram
-                e se sobrepõem.</p>
-            </article>
-        </section>
+    <section id="fenomenos">
 
-        <section id="exercicios" aria-labelledby="titulo-exercicios">
-            <h2 id="titulo-exercicios">Teste seus conhecimentos</h2>
+        <h2>Fenômenos ondulatórios</h2>
 
-            <form id="quiz">
+        <article>
+            <h3>Reflexão</h3>
+            <p>
+                A onda retorna ao encontrar uma superfície
+                ou obstáculo.
+            </p>
+        </article>
 
-                <fieldset>
-                    <legend>1. O que a Ondulatória estuda?</legend>
+        <article>
+            <h3>Refração</h3>
+            <p>
+                A onda passa de um meio para outro
+                e pode mudar sua velocidade.
+            </p>
+        </article>
 
-                    <label>
-                        <input type="radio" name="q1" value="a">
-                        Os movimentos dos planetas.
-                    </label>
+        <article>
+            <h3>Difração</h3>
+            <p>
+                A onda consegue contornar obstáculos
+                ou passar por aberturas.
+            </p>
+        </article>
 
-                    <label>
-                        <input type="radio" name="q1" value="b">
-                        As ondas e sua propagação.
-                    </label>
+        <article>
+            <h3>Interferência</h3>
+            <p>
+                Acontece quando duas ou mais ondas
+                se encontram.
+            </p>
+        </article>
 
-                    <label>
-                        <input type="radio" name="q1" value="c">
-                        A eletricidade estática.
-                    </label>
-                </fieldset>
+    </section>
 
-                <fieldset>
-                    <legend>2. Qual onda precisa de um meio material?</legend>
+    <section id="exercicios">
 
-                    <label>
-                        <input type="radio" name="q2" value="a">
-                        Onda mecânica.
-                    </label>
+        <h2>Teste seus conhecimentos</h2>
 
-                    <label>
-                        <input type="radio" name="q2" value="b">
-                        Onda eletromagnética.
-                    </label>
+        <form id="quiz">
 
-                    <label>
-                        <input type="radio" name="q2" value="c">
-                        Luz no vácuo.
-                    </label>
-                </fieldset>
+            <fieldset>
+                <legend>
+                    1. O que a Ondulatória estuda?
+                </legend>
 
-                <fieldset>
-                    <legend>3. Qual é a fórmula da velocidade da onda?</legend>
+                <label>
+                    <input type="radio" name="q1" value="a">
+                    Os planetas.
+                </label>
 
-                    <label>
-                        <input type="radio" name="q3" value="a">
-                        v = λ × f
-                    </label>
+                <label>
+                    <input type="radio" name="q1" value="b">
+                    As ondas.
+                </label>
 
-                    <label>
-                        <input type="radio" name="q3" value="b">
-                        v = T × f
-                    </label>
+                <label>
+                    <input type="radio" name="q1" value="c">
+                    Os animais.
+                </label>
+            </fieldset>
 
-                    <label>
-                        <input type="radio" name="q3" value="c">
-                        v = λ / T²
-                    </label>
-                </fieldset>
+            <fieldset>
+                <legend>
+                    2. Qual onda precisa de um meio material?
+                </legend>
 
-                <fieldset>
-                    <legend>4. Qual fenômeno permite que ondas contornem obstáculos?</legend>
+                <label>
+                    <input type="radio" name="q2" value="a">
+                    Onda mecânica.
+                </label>
 
-                    <label>
-                        <input type="radio" name="q4" value="a">
-                        Reflexão.
-                    </label>
+                <label>
+                    <input type="radio" name="q2" value="b">
+                    Onda eletromagnética.
+                </label>
+            </fieldset>
 
-                    <label>
-                        <input type="radio" name="q4" value="b">
-                        Refração.
-                    </label>
+            <fieldset>
+                <legend>
+                    3. Qual é a fórmula da velocidade?
+                </legend>
 
-                    <label>
-                        <input type="radio" name="q4" value="c">
-                        Difração.
-                    </label>
-                </fieldset>
+                <label>
+                    <input type="radio" name="q3" value="a">
+                    v = λ × f
+                </label>
 
-                <button type="submit">Corrigir respostas</button>
+                <label>
+                    <input type="radio" name="q3" value="b">
+                    f = 1 / T
+                </label>
+            </fieldset>
 
-                <p id="resultado" role="status" aria-live="polite"></p>
+            <button type="submit">
+                Corrigir respostas
+            </button>
 
-            </form>
-        </section>
+            <p id="resultado" role="status"
+            aria-live="polite"></p>
 
-    </main>
+        </form>
 
-    <footer>
-        <p>Projeto de Física - Ondulatória</p>
-        <p>Aprender Física pode ser acessível para todos!</p>
-    </footer>
+    </section>
 
-    <script>
-        const quiz = document.getElementById("quiz");
-        const resultado = document.getElementById("resultado");
+</main>
 
-        quiz.addEventListener("submit", function(event) {
+<footer>
+    <p>Ondulatória - Física para Todos</p>
+    <p>Educação acessível e inclusiva.</p>
+</footer>
+
+<script>
+
+    // AUMENTAR E DIMINUIR LETRAS
+
+    let tamanhoFonte = 18;
+
+    function atualizarFonte() {
+        document.documentElement.style.setProperty(
+            "--tamanho-fonte",
+            tamanhoFonte + "px"
+        );
+    }
+
+    function aumentarFonte() {
+        tamanhoFonte = Math.min(tamanhoFonte + 2, 30);
+        atualizarFonte();
+    }
+
+    function diminuirFonte() {
+        tamanhoFonte = Math.max(tamanhoFonte - 2, 14);
+        atualizarFonte();
+    }
+
+    // ALTO CONTRASTE
+
+    function alternarContraste() {
+
+        const ativo = document.body.classList.toggle("alto-contraste");
+
+        const botao = document.getElementById("contraste");
+
+        botao.setAttribute("aria-pressed", ativo);
+
+        botao.textContent = ativo
+            ? "Desativar alto contraste"
+            : "Ativar alto contraste";
+    }
+
+    // LEITURA EM VOZ ALTA
+
+    function lerPagina() {
+
+        if (!("speechSynthesis" in window)) {
+            alert("Seu navegador não oferece leitura em voz alta.");
+            return;
+        }
+
+        speechSynthesis.cancel();
+
+        const texto = document.querySelector("main").innerText;
+
+        const leitura = new SpeechSynthesisUtterance(texto);
+
+        leitura.lang = "pt-BR";
+        leitura.rate = 0.9;
+
+        speechSynthesis.speak(leitura);
+    }
+
+    // PARAR LEITURA
+
+    function pararLeitura() {
+        if ("speechSynthesis" in window) {
+            speechSynthesis.cancel();
+        }
+    }
+
+    // QUESTIONÁRIO
+
+    document.getElementById("quiz").addEventListener(
+        "submit",
+        function(event) {
+
             event.preventDefault();
 
             const respostas = {
                 q1: "b",
                 q2: "a",
-                q3: "a",
-                q4: "c"
+                q3: "a"
             };
 
             let pontos = 0;
 
-            for (const pergunta in respostas) {
+            for (let pergunta in respostas) {
+
                 const selecionada = document.querySelector(
                     `input[name="${pergunta}"]:checked`
                 );
 
-                if (selecionada && selecionada.value === respostas[pergunta]) {
+                if (
+                    selecionada &&
+                    selecionada.value === respostas[pergunta]
+                ) {
                     pontos++;
                 }
             }
 
-            resultado.textContent =
-                `Você acertou ${pontos} de 4 questões! ` +
-                (pontos === 4
-                    ? "Parabéns! Excelente trabalho!"
-                    : "Continue estudando e tente novamente!");
-        });
-    </script>
+            document.getElementById("resultado").textContent =
+                "Você acertou " + pontos +
+                " de 3 questões. Continue aprendendo!";
+        }
+    );
+
+</script>
 
 </body>
 </html>
